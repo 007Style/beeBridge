@@ -1,0 +1,69 @@
+name: BeeBridge
+options:
+  bundleIdPrefix: com.beebridge
+  deploymentTarget:
+    macOS: "13.0"
+  xcodeVersion: "15"
+  generateEmptyDirectories: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MACOSX_DEPLOYMENT_TARGET: "13.0"
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGNING_REQUIRED: "NO"
+    CODE_SIGNING_ALLOWED: "YES"
+    CODE_SIGN_IDENTITY: "-"
+    DEVELOPMENT_TEAM: ""
+    OTHER_CODE_SIGN_FLAGS: "--deep"
+
+targets:
+  BeeBridge:
+    type: application
+    platform: macOS
+    sources:
+      - path: BeeBridge
+        excludes:
+          - "**/*.md"
+    resources:
+      - path: BeeBridge/Assets.xcassets
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.beebridge.app
+        INFOPLIST_FILE: BeeBridge/Info.plist
+        CODE_SIGN_ENTITLEMENTS: BeeBridge/BeeBridge.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    entitlements:
+      path: BeeBridge/BeeBridge.entitlements
+    dependencies:
+      - sdk: CoreBluetooth.framework
+      - sdk: MultipeerConnectivity.framework
+      - sdk: ServiceManagement.framework
+      - sdk: UserNotifications.framework
+      - sdk: Security.framework
+      - sdk: CryptoKit.framework
+      - sdk: IOKit.framework
+
+  BeeBridgeTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: BeeBridgeTests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.beebridge.tests
+        INFOPLIST_FILE: BeeBridgeTests/Info.plist
+    dependencies:
+      - target: BeeBridge
+      - sdk: CoreBluetooth.framework
+
+  BeeBridgeDriverKit:
+    type: driver-extension
+    platform: macOS
+    sources:
+      - path: BeeBridgeDriverKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.beebridge.app.driverkit
+        INFOPLIST_FILE: BeeBridgeDriverKit/Info.plist
+        CODE_SIGN_ENTITLEMENTS: BeeBridgeDriverKit/BeeBridgeDriverKit.entitlements

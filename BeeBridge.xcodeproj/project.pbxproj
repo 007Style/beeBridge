@@ -1,0 +1,749 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		06E88D4B26874E1A57853FB3 /* SettingsWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 067B152C6CD80377FB0B9B4B /* SettingsWindowController.swift */; };
+		07EB0B48D140EF3E2341C3A2 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD2984FE51E7EA5D974B6E1D /* AppState.swift */; };
+		092997721879CA5B728B5CB9 /* ScreenZoneEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = D49335939ADA2B3C2B73F4B9 /* ScreenZoneEngine.swift */; };
+		09F09CB585E50AECD3F3B4CA /* ClipboardMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A9DCDA6B7C8395A34DCEFE9 /* ClipboardMonitor.swift */; };
+		0CE18B1A33759B7DD5368994 /* LatencyTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3168F1480AC7C7F36C252E5B /* LatencyTracker.swift */; };
+		0D53808FD864D92599BF141B /* UserNotifications.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 06A2528A924AF5BA2E04DFDC /* UserNotifications.framework */; };
+		0EB4DB590A0F91E9EBE7BB7F /* ClipboardSyncManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A8FA0958B99E49A30746B0D /* ClipboardSyncManager.swift */; };
+		1D930E0F5C3BF1F0433D06A4 /* PeerConnectionStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEBBAED4D70DD215B9FBCCB6 /* PeerConnectionStrategy.swift */; };
+		21C657C7082BC01731D6E3ED /* ScreenLayoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62C1680BE9B731C4B96F7390 /* ScreenLayoutView.swift */; };
+		2C64C01C00E3E85C0615A2FD /* CoreBluetooth.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BAECE6688F7EE985E353A5C8 /* CoreBluetooth.framework */; };
+		2CB94ABA633730C292F17419 /* StatusBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DFD68F8722451F77A88E295 /* StatusBarController.swift */; };
+		2D785EEC7EA2DAA75DE49D58 /* HiveAuthenticator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D326CE055D546AB851859712 /* HiveAuthenticator.swift */; };
+		2DB65FC4C008F4EE1F021CE4 /* InstructionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1E402EA71E3E2D3B2B962DB /* InstructionsView.swift */; };
+		33E9C228EADDC990DFAEE3EF /* LogViewerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCBADFC6CD2F89B54A020961 /* LogViewerView.swift */; };
+		33EB0CF6626C3A03BF9F7C8C /* StatusIconRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0524568E603AAEA757B8BA19 /* StatusIconRenderer.swift */; };
+		34C1EA8387E711AF372F06FA /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 649B5D4D1153B4B69074A52D /* AppDelegate.swift */; };
+		3F02ED79A7D985BC1491CD50 /* EventTapWatchdog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2865D92C871F59986E1BA71E /* EventTapWatchdog.swift */; };
+		49C6D8A422CE45B5C66BE541 /* LogStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0093842106BFE95F41FCC322 /* LogStore.swift */; };
+		5AE357425077E390B934C33E /* BluetoothManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 206FB3A7AD3A3BAEE2998FCA /* BluetoothManager.swift */; };
+		5D394AAC3B2DCAC4E2C9864E /* Logger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 886E1995C26A3C5F2BD252EF /* Logger.swift */; };
+		6005870F6E64017A61933F1F /* BeeBridgeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3984E32D84CF7A62738C8FA /* BeeBridgeApp.swift */; };
+		6CD2D8997AD03A4741A9ECF6 /* MultipeerManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430868CC9BFE7C31F82B3C8D /* MultipeerManager.swift */; };
+		6EFC2F1262A4C2B48DC7AB34 /* InputCaptureManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 728CEB582FC7A003E9885C3D /* InputCaptureManager.swift */; };
+		70740C3F0875717C072E8120 /* InputInjector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 716FCD7A16E47458BDFCDD1C /* InputInjector.swift */; };
+		72B6139D584FCA74FF44B91E /* CryptoKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 41CFB2378677B311291B8734 /* CryptoKit.framework */; };
+		79456C51BA00486188AD4F60 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EE799E0925E6A2634CC1EE76 /* Assets.xcassets */; };
+		7CC6017C33569A9D901AD2A1 /* BeeIdentity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38D3E03ACB0B912635F97D43 /* BeeIdentity.swift */; };
+		87586613F3D67C63612294C4 /* AppVersion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96E4288E945D406891B6BF0B /* AppVersion.swift */; };
+		9B381BFA0F9199166F6DEF96 /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0A2375139C0D2AF33BC8B92C /* Security.framework */; };
+		A0C3B1D2460F377D0EBF94A0 /* DriverKitStub.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8C239AE23D20E0452408B51 /* DriverKitStub.swift */; };
+		A49E75D38DB224C224B050E3 /* MultipeerConnectivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 16528FF6C14842C28D9E9E8C /* MultipeerConnectivity.framework */; };
+		A9A0F1544FE139D65F492192 /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD8B7E87F605C33DE135A4ED /* KeychainHelper.swift */; };
+		AB6E8527B816F7A5806D3FAD /* HiveManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C49609796ADFBC43686D8796 /* HiveManager.swift */; };
+		AC842F17726117D6EE1AA5FB /* GATTConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8805F1600078A3229426CFF1 /* GATTConstants.swift */; };
+		B5EB9301E4398F60EC1ECED4 /* CoreBluetooth.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BAECE6688F7EE985E353A5C8 /* CoreBluetooth.framework */; };
+		CE0EB6459D7B70B8EE13E3EC /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 372AB66C4FA47A1112C79116 /* IOKit.framework */; };
+		E4F8315AECC83DA080F0C2CC /* InputDeserializer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2895708221786527F47B282 /* InputDeserializer.swift */; };
+		E5C3890738637DD625DB8F09 /* InputSerializer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 697F3754A20A2B0540552F70 /* InputSerializer.swift */; };
+		E9C3E906B177B0112493923F /* PeerSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 248E1FF578F330B8F20A4617 /* PeerSession.swift */; };
+		EEF27929AD5A0429913E7C4A /* BeeBridgeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE22CEB522130A993B0C7CCA /* BeeBridgeTests.swift */; };
+		F582F347CBE6FB3A47F5B234 /* SyntheticEventGuard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EA85FF662FA6AE4E67E0E55 /* SyntheticEventGuard.swift */; };
+		F70E32653C1B5B2BA1708893 /* ClipboardSerializer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11368233A45BBE73F346A269 /* ClipboardSerializer.swift */; };
+		FABF84E78D15C6C8A683DBD8 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87805D0CCEFAF37F45344E6B /* SettingsView.swift */; };
+		FB00606B2C939F2FAB077103 /* ServiceManagement.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 059A0C72C5D1A30212359AE9 /* ServiceManagement.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		00389E15E1531786275E889A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 612384063EA8E63461872FE5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C9BCE216893380A9023414F1;
+			remoteInfo = BeeBridge;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0093842106BFE95F41FCC322 /* LogStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogStore.swift; sourceTree = "<group>"; };
+		0524568E603AAEA757B8BA19 /* StatusIconRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusIconRenderer.swift; sourceTree = "<group>"; };
+		059A0C72C5D1A30212359AE9 /* ServiceManagement.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ServiceManagement.framework; path = System/Library/Frameworks/ServiceManagement.framework; sourceTree = SDKROOT; };
+		067B152C6CD80377FB0B9B4B /* SettingsWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsWindowController.swift; sourceTree = "<group>"; };
+		06A2528A924AF5BA2E04DFDC /* UserNotifications.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UserNotifications.framework; path = System/Library/Frameworks/UserNotifications.framework; sourceTree = SDKROOT; };
+		0A2375139C0D2AF33BC8B92C /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		11368233A45BBE73F346A269 /* ClipboardSerializer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardSerializer.swift; sourceTree = "<group>"; };
+		16528FF6C14842C28D9E9E8C /* MultipeerConnectivity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MultipeerConnectivity.framework; path = System/Library/Frameworks/MultipeerConnectivity.framework; sourceTree = SDKROOT; };
+		206FB3A7AD3A3BAEE2998FCA /* BluetoothManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothManager.swift; sourceTree = "<group>"; };
+		248E1FF578F330B8F20A4617 /* PeerSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeerSession.swift; sourceTree = "<group>"; };
+		2865D92C871F59986E1BA71E /* EventTapWatchdog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventTapWatchdog.swift; sourceTree = "<group>"; };
+		2A8FA0958B99E49A30746B0D /* ClipboardSyncManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardSyncManager.swift; sourceTree = "<group>"; };
+		2EA85FF662FA6AE4E67E0E55 /* SyntheticEventGuard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyntheticEventGuard.swift; sourceTree = "<group>"; };
+		3168F1480AC7C7F36C252E5B /* LatencyTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LatencyTracker.swift; sourceTree = "<group>"; };
+		372AB66C4FA47A1112C79116 /* IOKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOKit.framework; path = System/Library/Frameworks/IOKit.framework; sourceTree = SDKROOT; };
+		38D3E03ACB0B912635F97D43 /* BeeIdentity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BeeIdentity.swift; sourceTree = "<group>"; };
+		3A9DCDA6B7C8395A34DCEFE9 /* ClipboardMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardMonitor.swift; sourceTree = "<group>"; };
+		3DFD68F8722451F77A88E295 /* StatusBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBarController.swift; sourceTree = "<group>"; };
+		3DFF67394021EA53CA0DEBD4 /* BeeBridgeDriverKit.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BeeBridgeDriverKit.entitlements; sourceTree = "<group>"; };
+		41CFB2378677B311291B8734 /* CryptoKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CryptoKit.framework; path = System/Library/Frameworks/CryptoKit.framework; sourceTree = SDKROOT; };
+		430868CC9BFE7C31F82B3C8D /* MultipeerManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultipeerManager.swift; sourceTree = "<group>"; };
+		47086B232C00E06B4AFB6098 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		4BB84E97C7A70B12C0E7E6B6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		62C1680BE9B731C4B96F7390 /* ScreenLayoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenLayoutView.swift; sourceTree = "<group>"; };
+		649B5D4D1153B4B69074A52D /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		697F3754A20A2B0540552F70 /* InputSerializer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputSerializer.swift; sourceTree = "<group>"; };
+		716FCD7A16E47458BDFCDD1C /* InputInjector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputInjector.swift; sourceTree = "<group>"; };
+		728CEB582FC7A003E9885C3D /* InputCaptureManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputCaptureManager.swift; sourceTree = "<group>"; };
+		87805D0CCEFAF37F45344E6B /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		8805F1600078A3229426CFF1 /* GATTConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GATTConstants.swift; sourceTree = "<group>"; };
+		886E1995C26A3C5F2BD252EF /* Logger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Logger.swift; sourceTree = "<group>"; };
+		96E4288E945D406891B6BF0B /* AppVersion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppVersion.swift; sourceTree = "<group>"; };
+		A108C547A1B3D4ADD70094B9 /* BeeBridge.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BeeBridge.entitlements; sourceTree = "<group>"; };
+		AE22CEB522130A993B0C7CCA /* BeeBridgeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BeeBridgeTests.swift; sourceTree = "<group>"; };
+		B146CD00DF8AC9D3D4A73437 /* BeeBridgeDriverKit.dext */ = {isa = PBXFileReference; explicitFileType = "wrapper.driver-extension"; includeInIndex = 0; path = BeeBridgeDriverKit.dext; sourceTree = BUILT_PRODUCTS_DIR; };
+		B2895708221786527F47B282 /* InputDeserializer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputDeserializer.swift; sourceTree = "<group>"; };
+		B8C239AE23D20E0452408B51 /* DriverKitStub.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriverKitStub.swift; sourceTree = "<group>"; };
+		BAECE6688F7EE985E353A5C8 /* CoreBluetooth.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreBluetooth.framework; path = System/Library/Frameworks/CoreBluetooth.framework; sourceTree = SDKROOT; };
+		BEBBAED4D70DD215B9FBCCB6 /* PeerConnectionStrategy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeerConnectionStrategy.swift; sourceTree = "<group>"; };
+		C49609796ADFBC43686D8796 /* HiveManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HiveManager.swift; sourceTree = "<group>"; };
+		D326CE055D546AB851859712 /* HiveAuthenticator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HiveAuthenticator.swift; sourceTree = "<group>"; };
+		D49335939ADA2B3C2B73F4B9 /* ScreenZoneEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenZoneEngine.swift; sourceTree = "<group>"; };
+		D4B89D45FD9892EA16611D17 /* BeeBridgeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BeeBridgeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DCBADFC6CD2F89B54A020961 /* LogViewerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogViewerView.swift; sourceTree = "<group>"; };
+		DD2984FE51E7EA5D974B6E1D /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		E1E402EA71E3E2D3B2B962DB /* InstructionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstructionsView.swift; sourceTree = "<group>"; };
+		E3984E32D84CF7A62738C8FA /* BeeBridgeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BeeBridgeApp.swift; sourceTree = "<group>"; };
+		E72E1D7C42269C51BFD8F06D /* BeeBridge.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BeeBridge.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EE799E0925E6A2634CC1EE76 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F0697AC560C1E9C0AF379CD1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		FD8B7E87F605C33DE135A4ED /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6B9FAE81C9A237638DC21AC2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2C64C01C00E3E85C0615A2FD /* CoreBluetooth.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		77EC18DAA43124B75539D913 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B5EB9301E4398F60EC1ECED4 /* CoreBluetooth.framework in Frameworks */,
+				A49E75D38DB224C224B050E3 /* MultipeerConnectivity.framework in Frameworks */,
+				FB00606B2C939F2FAB077103 /* ServiceManagement.framework in Frameworks */,
+				0D53808FD864D92599BF141B /* UserNotifications.framework in Frameworks */,
+				9B381BFA0F9199166F6DEF96 /* Security.framework in Frameworks */,
+				72B6139D584FCA74FF44B91E /* CryptoKit.framework in Frameworks */,
+				CE0EB6459D7B70B8EE13E3EC /* IOKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1BCBD4113D219E059F745356 /* HID */ = {
+			isa = PBXGroup;
+			children = (
+				2865D92C871F59986E1BA71E /* EventTapWatchdog.swift */,
+				728CEB582FC7A003E9885C3D /* InputCaptureManager.swift */,
+				B2895708221786527F47B282 /* InputDeserializer.swift */,
+				716FCD7A16E47458BDFCDD1C /* InputInjector.swift */,
+				697F3754A20A2B0540552F70 /* InputSerializer.swift */,
+				D49335939ADA2B3C2B73F4B9 /* ScreenZoneEngine.swift */,
+				2EA85FF662FA6AE4E67E0E55 /* SyntheticEventGuard.swift */,
+			);
+			path = HID;
+			sourceTree = "<group>";
+		};
+		48CCF0225C9C6C87F3D067CD /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				BAECE6688F7EE985E353A5C8 /* CoreBluetooth.framework */,
+				41CFB2378677B311291B8734 /* CryptoKit.framework */,
+				372AB66C4FA47A1112C79116 /* IOKit.framework */,
+				16528FF6C14842C28D9E9E8C /* MultipeerConnectivity.framework */,
+				0A2375139C0D2AF33BC8B92C /* Security.framework */,
+				059A0C72C5D1A30212359AE9 /* ServiceManagement.framework */,
+				06A2528A924AF5BA2E04DFDC /* UserNotifications.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		5290401B5FCE1FF866364B5B /* Logging */ = {
+			isa = PBXGroup;
+			children = (
+				886E1995C26A3C5F2BD252EF /* Logger.swift */,
+				0093842106BFE95F41FCC322 /* LogStore.swift */,
+			);
+			path = Logging;
+			sourceTree = "<group>";
+		};
+		7B6A3077977FE5E2D80E95A9 /* Clipboard */ = {
+			isa = PBXGroup;
+			children = (
+				3A9DCDA6B7C8395A34DCEFE9 /* ClipboardMonitor.swift */,
+				11368233A45BBE73F346A269 /* ClipboardSerializer.swift */,
+				2A8FA0958B99E49A30746B0D /* ClipboardSyncManager.swift */,
+				430868CC9BFE7C31F82B3C8D /* MultipeerManager.swift */,
+			);
+			path = Clipboard;
+			sourceTree = "<group>";
+		};
+		7C7E10A051478C1EF51A041A /* BeeBridgeTests */ = {
+			isa = PBXGroup;
+			children = (
+				AE22CEB522130A993B0C7CCA /* BeeBridgeTests.swift */,
+				F0697AC560C1E9C0AF379CD1 /* Info.plist */,
+			);
+			path = BeeBridgeTests;
+			sourceTree = "<group>";
+		};
+		8A9C3B6E63A9C2F44DA70675 /* BeeBridgeDriverKit */ = {
+			isa = PBXGroup;
+			children = (
+				3DFF67394021EA53CA0DEBD4 /* BeeBridgeDriverKit.entitlements */,
+				B8C239AE23D20E0452408B51 /* DriverKitStub.swift */,
+				4BB84E97C7A70B12C0E7E6B6 /* Info.plist */,
+			);
+			path = BeeBridgeDriverKit;
+			sourceTree = "<group>";
+		};
+		98A193B782C490D4C2DCD1BA /* Hive */ = {
+			isa = PBXGroup;
+			children = (
+				C49609796ADFBC43686D8796 /* HiveManager.swift */,
+				FD8B7E87F605C33DE135A4ED /* KeychainHelper.swift */,
+			);
+			path = Hive;
+			sourceTree = "<group>";
+		};
+		9C66B5CCC5F0357D899A4160 /* Bluetooth */ = {
+			isa = PBXGroup;
+			children = (
+				38D3E03ACB0B912635F97D43 /* BeeIdentity.swift */,
+				206FB3A7AD3A3BAEE2998FCA /* BluetoothManager.swift */,
+				8805F1600078A3229426CFF1 /* GATTConstants.swift */,
+				D326CE055D546AB851859712 /* HiveAuthenticator.swift */,
+				3168F1480AC7C7F36C252E5B /* LatencyTracker.swift */,
+				BEBBAED4D70DD215B9FBCCB6 /* PeerConnectionStrategy.swift */,
+				248E1FF578F330B8F20A4617 /* PeerSession.swift */,
+			);
+			path = Bluetooth;
+			sourceTree = "<group>";
+		};
+		A475F1B0A30ADF17C6307145 /* BeeBridge */ = {
+			isa = PBXGroup;
+			children = (
+				EE799E0925E6A2634CC1EE76 /* Assets.xcassets */,
+				A108C547A1B3D4ADD70094B9 /* BeeBridge.entitlements */,
+				47086B232C00E06B4AFB6098 /* Info.plist */,
+				A715C47DADAC983573D31607 /* App */,
+				9C66B5CCC5F0357D899A4160 /* Bluetooth */,
+				7B6A3077977FE5E2D80E95A9 /* Clipboard */,
+				1BCBD4113D219E059F745356 /* HID */,
+				98A193B782C490D4C2DCD1BA /* Hive */,
+				5290401B5FCE1FF866364B5B /* Logging */,
+				AFC75DC694C6A8FBDEDFAD7D /* UI */,
+			);
+			path = BeeBridge;
+			sourceTree = "<group>";
+		};
+		A715C47DADAC983573D31607 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				649B5D4D1153B4B69074A52D /* AppDelegate.swift */,
+				DD2984FE51E7EA5D974B6E1D /* AppState.swift */,
+				96E4288E945D406891B6BF0B /* AppVersion.swift */,
+				E3984E32D84CF7A62738C8FA /* BeeBridgeApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		AFC75DC694C6A8FBDEDFAD7D /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				E1E402EA71E3E2D3B2B962DB /* InstructionsView.swift */,
+				DCBADFC6CD2F89B54A020961 /* LogViewerView.swift */,
+				62C1680BE9B731C4B96F7390 /* ScreenLayoutView.swift */,
+				87805D0CCEFAF37F45344E6B /* SettingsView.swift */,
+				067B152C6CD80377FB0B9B4B /* SettingsWindowController.swift */,
+				3DFD68F8722451F77A88E295 /* StatusBarController.swift */,
+				0524568E603AAEA757B8BA19 /* StatusIconRenderer.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		E213336249758C2F735629A5 = {
+			isa = PBXGroup;
+			children = (
+				A475F1B0A30ADF17C6307145 /* BeeBridge */,
+				8A9C3B6E63A9C2F44DA70675 /* BeeBridgeDriverKit */,
+				7C7E10A051478C1EF51A041A /* BeeBridgeTests */,
+				48CCF0225C9C6C87F3D067CD /* Frameworks */,
+				F59E7F4093CCB669ABF0D87F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F59E7F4093CCB669ABF0D87F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E72E1D7C42269C51BFD8F06D /* BeeBridge.app */,
+				B146CD00DF8AC9D3D4A73437 /* BeeBridgeDriverKit.dext */,
+				D4B89D45FD9892EA16611D17 /* BeeBridgeTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C9BCE216893380A9023414F1 /* BeeBridge */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F7809100C5A177E0D0394F1A /* Build configuration list for PBXNativeTarget "BeeBridge" */;
+			buildPhases = (
+				971A05147D965184A58B4FD8 /* Sources */,
+				C18E208D214413EB4CA5CA04 /* Resources */,
+				77EC18DAA43124B75539D913 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BeeBridge;
+			packageProductDependencies = (
+			);
+			productName = BeeBridge;
+			productReference = E72E1D7C42269C51BFD8F06D /* BeeBridge.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DD166BAC4E9F02A7340421DE /* BeeBridgeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 21EA35517E2726CB60B14C0E /* Build configuration list for PBXNativeTarget "BeeBridgeTests" */;
+			buildPhases = (
+				A96D64D6827ACA736BED01C8 /* Sources */,
+				6B9FAE81C9A237638DC21AC2 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4CD571F32CFE142EB0CC6219 /* PBXTargetDependency */,
+			);
+			name = BeeBridgeTests;
+			packageProductDependencies = (
+			);
+			productName = BeeBridgeTests;
+			productReference = D4B89D45FD9892EA16611D17 /* BeeBridgeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		FCB4062002C815104E41DA7E /* BeeBridgeDriverKit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 917D8A7488A45AAA1126B286 /* Build configuration list for PBXNativeTarget "BeeBridgeDriverKit" */;
+			buildPhases = (
+				2FA54CEA56FE4D25D0D9B1B5 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BeeBridgeDriverKit;
+			packageProductDependencies = (
+			);
+			productName = BeeBridgeDriverKit;
+			productReference = B146CD00DF8AC9D3D4A73437 /* BeeBridgeDriverKit.dext */;
+			productType = "com.apple.product-type.driver-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		612384063EA8E63461872FE5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					C9BCE216893380A9023414F1 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					DD166BAC4E9F02A7340421DE = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					FCB4062002C815104E41DA7E = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = A50C7B09F50504D8483AE404 /* Build configuration list for PBXProject "BeeBridge" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = E213336249758C2F735629A5;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F59E7F4093CCB669ABF0D87F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C9BCE216893380A9023414F1 /* BeeBridge */,
+				DD166BAC4E9F02A7340421DE /* BeeBridgeTests */,
+				FCB4062002C815104E41DA7E /* BeeBridgeDriverKit */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C18E208D214413EB4CA5CA04 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				79456C51BA00486188AD4F60 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2FA54CEA56FE4D25D0D9B1B5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A0C3B1D2460F377D0EBF94A0 /* DriverKitStub.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		971A05147D965184A58B4FD8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				34C1EA8387E711AF372F06FA /* AppDelegate.swift in Sources */,
+				07EB0B48D140EF3E2341C3A2 /* AppState.swift in Sources */,
+				87586613F3D67C63612294C4 /* AppVersion.swift in Sources */,
+				6005870F6E64017A61933F1F /* BeeBridgeApp.swift in Sources */,
+				7CC6017C33569A9D901AD2A1 /* BeeIdentity.swift in Sources */,
+				5AE357425077E390B934C33E /* BluetoothManager.swift in Sources */,
+				09F09CB585E50AECD3F3B4CA /* ClipboardMonitor.swift in Sources */,
+				F70E32653C1B5B2BA1708893 /* ClipboardSerializer.swift in Sources */,
+				0EB4DB590A0F91E9EBE7BB7F /* ClipboardSyncManager.swift in Sources */,
+				3F02ED79A7D985BC1491CD50 /* EventTapWatchdog.swift in Sources */,
+				AC842F17726117D6EE1AA5FB /* GATTConstants.swift in Sources */,
+				2D785EEC7EA2DAA75DE49D58 /* HiveAuthenticator.swift in Sources */,
+				AB6E8527B816F7A5806D3FAD /* HiveManager.swift in Sources */,
+				6EFC2F1262A4C2B48DC7AB34 /* InputCaptureManager.swift in Sources */,
+				E4F8315AECC83DA080F0C2CC /* InputDeserializer.swift in Sources */,
+				70740C3F0875717C072E8120 /* InputInjector.swift in Sources */,
+				E5C3890738637DD625DB8F09 /* InputSerializer.swift in Sources */,
+				2DB65FC4C008F4EE1F021CE4 /* InstructionsView.swift in Sources */,
+				A9A0F1544FE139D65F492192 /* KeychainHelper.swift in Sources */,
+				0CE18B1A33759B7DD5368994 /* LatencyTracker.swift in Sources */,
+				49C6D8A422CE45B5C66BE541 /* LogStore.swift in Sources */,
+				33E9C228EADDC990DFAEE3EF /* LogViewerView.swift in Sources */,
+				5D394AAC3B2DCAC4E2C9864E /* Logger.swift in Sources */,
+				6CD2D8997AD03A4741A9ECF6 /* MultipeerManager.swift in Sources */,
+				1D930E0F5C3BF1F0433D06A4 /* PeerConnectionStrategy.swift in Sources */,
+				E9C3E906B177B0112493923F /* PeerSession.swift in Sources */,
+				21C657C7082BC01731D6E3ED /* ScreenLayoutView.swift in Sources */,
+				092997721879CA5B728B5CB9 /* ScreenZoneEngine.swift in Sources */,
+				FABF84E78D15C6C8A683DBD8 /* SettingsView.swift in Sources */,
+				06E88D4B26874E1A57853FB3 /* SettingsWindowController.swift in Sources */,
+				2CB94ABA633730C292F17419 /* StatusBarController.swift in Sources */,
+				33EB0CF6626C3A03BF9F7C8C /* StatusIconRenderer.swift in Sources */,
+				F582F347CBE6FB3A47F5B234 /* SyntheticEventGuard.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A96D64D6827ACA736BED01C8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EEF27929AD5A0429913E7C4A /* BeeBridgeTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4CD571F32CFE142EB0CC6219 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C9BCE216893380A9023414F1 /* BeeBridge */;
+			targetProxy = 00389E15E1531786275E889A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0EBF8A63A66EF1EC4440B40C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CODE_SIGN_FLAGS = "--deep";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		11DD49D41A4FA6401769732E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = BeeBridge/BeeBridge.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = BeeBridge/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.beebridge.app;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		3801EE70761E3041B082440B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = BeeBridgeDriverKit/BeeBridgeDriverKit.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = BeeBridgeDriverKit/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.beebridge.app.driverkit;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		623F3839D9B87B937CF93F75 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = BeeBridgeTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.beebridge.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BeeBridge.app/Contents/MacOS/BeeBridge";
+			};
+			name = Release;
+		};
+		81039B76ACEC155A1AB5F1E2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = BeeBridgeTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.beebridge.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BeeBridge.app/Contents/MacOS/BeeBridge";
+			};
+			name = Debug;
+		};
+		8876F61C4190D279E04CA9F9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = BeeBridgeDriverKit/BeeBridgeDriverKit.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = BeeBridgeDriverKit/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.beebridge.app.driverkit;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		8C1205C3C72FAC8CF8750AF3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = BeeBridge/BeeBridge.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = BeeBridge/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.beebridge.app;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		C82236E344C2C8AD9C895EC2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				OTHER_CODE_SIGN_FLAGS = "--deep";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		21EA35517E2726CB60B14C0E /* Build configuration list for PBXNativeTarget "BeeBridgeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				81039B76ACEC155A1AB5F1E2 /* Debug */,
+				623F3839D9B87B937CF93F75 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		917D8A7488A45AAA1126B286 /* Build configuration list for PBXNativeTarget "BeeBridgeDriverKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8876F61C4190D279E04CA9F9 /* Debug */,
+				3801EE70761E3041B082440B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A50C7B09F50504D8483AE404 /* Build configuration list for PBXProject "BeeBridge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0EBF8A63A66EF1EC4440B40C /* Debug */,
+				C82236E344C2C8AD9C895EC2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F7809100C5A177E0D0394F1A /* Build configuration list for PBXNativeTarget "BeeBridge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8C1205C3C72FAC8CF8750AF3 /* Debug */,
+				11DD49D41A4FA6401769732E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 612384063EA8E63461872FE5 /* Project object */;
+}

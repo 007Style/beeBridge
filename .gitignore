@@ -1,0 +1,42 @@
+# macOS
+.DS_Store
+*.DS_Store
+
+# Xcode build artifacts
+.build/
+DerivedData/
+*.xcuserstate
+*.xcuserdata/
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+# Code signing
+*.p12
+*.mobileprovision
+*.provisionprofile
+
+# DMG artifacts
+*.dmg
+
+# Swift Package Manager
+.swiftpm/
+
+# Instruments
+*.trace
+
+# Log files
+*.log
+
+# Compiled binaries / objects
+*.o
+*.a
+
+# Conversation/planning notes (local only)
+beeBridge-Plan-Conversation.md
+beebridge-plan.md
+bob-task-*.json

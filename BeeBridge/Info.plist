@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>BeeBridge</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.beebridge.app</string>
+    <key>CFBundleVersion</key>
+    <string>3</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1.2</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSBluetoothPeripheralUsageDescription</key>
+    <string>BeeBridge uses Bluetooth to share keyboard and mouse with other Macs in your Hive.</string>
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>BeeBridge uses Bluetooth to share keyboard and mouse with other Macs in your Hive.</string>
+    <key>NSBluetoothCentralUsageDescription</key>
+    <string>BeeBridge scans for nearby Macs to join your Hive.</string>
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>BeeBridge uses local network discovery for large file clipboard transfers.</string>
+    <key>NSBonjourServices</key>
+    <array>
+        <string>_beebridge-clip._tcp</string>
+    </array>
+</dict>
+</plist>
